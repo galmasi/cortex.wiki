@@ -3,6 +3,7 @@
 
 If you don't care to compile your own cortex proxy, use mine. Get an API key from [RITS](https://rits.fmaas.res.ibm.com/), and then write the following into your ~/.claude/settings.json file:
 
+```
 {
   "env": {
     "ANTHROPIC_BASE_URL": "https://inference-3scale-apicast-production.apps.rits.fmaas.res.ibm.com/zai-org-glm-4-6v",
@@ -16,7 +17,7 @@ If you don't care to compile your own cortex proxy, use mine. Get an API key fro
   "alwaysThinkingEnabled": false,
   ...
 }
-
+```
 
 This ought to give you a working claude code session. Temporary and none to secure since all your prompts are passing through my VM, and TLS certificate verification is disabled -- I'll make cortex work with letsencrypt certs eventually, but I didn't want my post to hang fire on this one issue.
 
